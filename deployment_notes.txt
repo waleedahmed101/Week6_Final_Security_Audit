@@ -1,0 +1,6 @@
+Deployment Notes (sample):
+
+- Enable unattended-upgrades to auto install security patches.
+- Use Docker runtime flags: --read-only, --cap-drop=ALL, limit memory and pids.
+- Configure Dependabot or GitHub Actions for dependency scanning.
+- Use Trivy to scan images before deployment.
